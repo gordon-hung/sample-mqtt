@@ -1,0 +1,6 @@
+@SampleMqtt.CollectorCenter_HostAddress = http://localhost:5120
+
+GET {{SampleMqtt.CollectorCenter_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
