@@ -1,6 +1,6 @@
 # sample-mqtt
 
-[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-mqtt)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-mqtt)
 
 [English](README.md) | **繁體中文**
 
