@@ -1,5 +1,7 @@
 # sample-mqtt
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-mqtt)
+
 **English** | [繁體中文](README.zh-TW.md)
 
 An **MQTT** publish/subscribe sample built on [MQTTnet](https://github.com/dotnet/MQTTnet) (managed client). A small reusable library wraps the client, a **Sensor** Web API publishes temperature and humidity readings, and a **CollectorCenter** subscribes and processes them. Both apps export OpenTelemetry traces and metrics.

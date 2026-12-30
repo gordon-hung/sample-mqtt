@@ -1,5 +1,7 @@
 # sample-mqtt
 
+[![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-mqtt)
+
 [English](README.md) | **繁體中文**
 
 以 [MQTTnet](https://github.com/dotnet/MQTTnet)（managed client）實作的 **MQTT** 發佈／訂閱範例。一個可重用的小型函式庫封裝用戶端，**Sensor** Web API 發佈溫度與濕度資料，**CollectorCenter** 訂閱並處理。兩個應用程式都會輸出 OpenTelemetry 追蹤與指標。
