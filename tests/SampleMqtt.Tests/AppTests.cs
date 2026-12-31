@@ -24,7 +24,7 @@ public sealed class AppTests
         using var response = await client.PostAsJsonAsync(path, 25.5);
 
         Assert.Equal(HttpStatusCode.OK, response.StatusCode);
-        var reading = JsonDocument.Parse(JsonDocument.Parse(payload).RootElement.GetProperty("Payload").GetString()!).RootElement;
+        var reading = JsonElement.Parse(JsonElement.Parse(payload).GetProperty("Payload").GetString()!);
         Assert.Equal(25.5, reading.GetProperty(property).GetDouble());
     }
 

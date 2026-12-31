@@ -89,7 +89,7 @@ public sealed class MessageTests
 
         await new MqttMessage(NullLogger<MqttMessage>.Instance, client, source).EnqueueAsync("home/data", "25.5");
 
-        var json = JsonDocument.Parse(envelope).RootElement;
+        var json = JsonElement.Parse(envelope);
         Assert.Equal("25.5", json.GetProperty("Payload").GetString());
         Assert.Equal(32, json.GetProperty("TraceId").GetString()!.Length);
         Assert.Equal(16, json.GetProperty("SpanId").GetString()!.Length);

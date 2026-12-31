@@ -60,12 +60,12 @@ internal class MqttClient(
 
     public async Task StopAsync()
     {
-        await _mqttClient.StopAsync();
+        await _mqttClient.StopAsync().ConfigureAwait(false);
     }
 
     public async Task StartAsync()
     {
-        await _mqttClient.StartAsync(_managedMqttClientOptions);
+        await _mqttClient.StartAsync(_managedMqttClientOptions).ConfigureAwait(false);
 
         // 設定事件處理器
         _mqttClient.ConnectedAsync += OnConnectedAsync;
@@ -86,7 +86,7 @@ internal class MqttClient(
                 RetainHandling = filter.RetainHandling,
                 Topic = filter.Topic
             }).ToArray();
-            await _mqttClient.SubscribeAsync(mqttTopicFilters);
+            await _mqttClient.SubscribeAsync(mqttTopicFilters).ConfigureAwait(false);
         }
         _mqttClient.ApplicationMessageReceivedAsync += mqttApplicationMessageReceivedHandler.HandleMessageAsync;
     }
