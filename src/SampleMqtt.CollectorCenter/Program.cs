@@ -147,4 +147,4 @@ app.UseHttpMetrics();
 // Register the EasyMqtt middleware to handle MQTT messages
 app.UseEasyMqtt();
 
-app.Run();
+await app.RunAsync().ConfigureAwait(false);
