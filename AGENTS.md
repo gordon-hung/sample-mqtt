@@ -33,7 +33,7 @@ dotnet build
 
 This repository has no test projects. At minimum, make sure `dotnet build` succeeds without new warnings.
 
-CI runs on GitHub Actions: `.github/workflows/dotnet.yml`. Keep the `dotnet-version` in every workflow in line with the target framework.
+CI runs on GitHub Actions: `.github/workflows/dotnet.yml`, `.github/workflows/sonarcloud.yml`. Keep the `dotnet-version` in every workflow in line with the target framework.
 
 ## Conventions
 
