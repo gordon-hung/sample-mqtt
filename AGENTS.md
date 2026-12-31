@@ -23,17 +23,19 @@ The README explains what this sample demonstrates, how it is organised and how t
   - `src/SampleMqtt.CollectorCenter/SampleMqtt.CollectorCenter.csproj` (web)
   - `src/SampleMqtt.Sensor/SampleMqtt.Sensor.csproj` (web)
   - `src/SampleMqtt/SampleMqtt.csproj` (library/app)
+  - `tests/SampleMqtt.Tests/SampleMqtt.Tests.csproj` (tests)
 
 ## Build and test
 
 ```bash
 dotnet restore
 dotnet build
+dotnet test
 ```
 
-This repository has no test projects. At minimum, make sure `dotnet build` succeeds without new warnings.
+Tests must stay isolated: never connect to a real MQTT broker, OpenTelemetry collector or any other external service. Start the apps through `IsolatedAppFactory`, and test the client only against the broker that `MqttClientTests` hosts inside the test process. Keep line coverage at 80% or above, and make sure `dotnet build` succeeds without new warnings.
 
-CI runs on GitHub Actions: `.github/workflows/dotnet.yml`, `.github/workflows/sonarcloud.yml`. Keep the `dotnet-version` in every workflow in line with the target framework.
+CI runs on GitHub Actions: `.github/workflows/codecov.yml`, `.github/workflows/dotnet.yml`, `.github/workflows/sonarcloud.yml`. Keep the `dotnet-version` in every workflow in line with the target framework.
 
 ## Conventions
 

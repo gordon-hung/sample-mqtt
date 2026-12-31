@@ -1,6 +1,6 @@
 # sample-mqtt
 
-[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-mqtt)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-mqtt) [![codecov](https://codecov.io/github/gordon-hung/sample-mqtt/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-mqtt)
 
 [English](README.md) | **繁體中文**
 
@@ -44,6 +44,14 @@ dotnet run --project src/SampleMqtt.Sensor
 ```
 
 OTLP 端點由 `appsettings.json` 的 `OtelExporterOtlpEndpoint` 設定。
+
+## 執行測試
+
+```bash
+dotnet test
+```
+
+`tests/SampleMqtt.Tests` 的測試會在測試程序內啟動自己的 MQTT broker，不需要外部 broker。
 
 ## 給 AI agent
 

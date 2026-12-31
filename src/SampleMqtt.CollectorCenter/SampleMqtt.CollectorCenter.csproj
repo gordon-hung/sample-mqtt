@@ -26,4 +26,8 @@
 	  <ProjectReference Include="..\SampleMqtt\SampleMqtt.csproj" />
 	</ItemGroup>
 
+	<ItemGroup>
+		<InternalsVisibleTo Include="SampleMqtt.Tests" />
+	</ItemGroup>
+
 </Project>

@@ -1,6 +1,6 @@
 # sample-mqtt
 
-[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-mqtt)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-mqtt) [![codecov](https://codecov.io/github/gordon-hung/sample-mqtt/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-mqtt)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -44,6 +44,14 @@ dotnet run --project src/SampleMqtt.Sensor
 ```
 
 The OTLP endpoint is configured with `OtelExporterOtlpEndpoint` in `appsettings.json`.
+
+## Running the tests
+
+```bash
+dotnet test
+```
+
+The tests in `tests/SampleMqtt.Tests` host their own MQTT broker inside the test process, so no external broker is needed.
 
 ## For AI agents
 
