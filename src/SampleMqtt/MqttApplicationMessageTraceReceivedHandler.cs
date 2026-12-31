@@ -11,8 +11,8 @@ internal class MqttApplicationMessageTraceReceivedHandler(
 {
     public Task HandleMessageAsync(MqttApplicationMessageReceivedEventArgs arg)
     {
-        var topic = arg.ApplicationMessage?.Topic;
-        var payloadText = arg.ApplicationMessage?.PayloadSegment ?? Array.Empty<byte>();
+        var topic = arg.ApplicationMessage.Topic;
+        var payloadText = arg.ApplicationMessage.PayloadSegment;
 
         var jsonNode = JsonNode.Parse(Encoding.UTF8.GetString(payloadText));
         var spanId = jsonNode?["SpanId"]?.GetValue<string>() ?? string.Empty;
