@@ -13,6 +13,7 @@
 | `SampleMqtt` | 函式庫：`IMqttClient`、`AddEasyMqttClient(...)`，發佈用的 topic **enqueue filter** 與訂閱用的 topic **received filter／handler**，以及追蹤用的訊息處理器。 |
 | `SampleMqtt.Sensor` | 發佈端 Web API。`POST /api/Temperature` 發佈到 `home/temperature/data`；`POST /api/Humidity` 發佈到 `home/humidity/data`。 |
 | `SampleMqtt.CollectorCenter` | 訂閱端。由 `TemperatureReceivedHandle` 與 `HumidityReceivedHandle` 處理收到的訊息。 |
+| `SampleMqtt.ServiceDefaults` | 函式庫：兩個應用程式相同的 Web API 基礎設定（controller、OpenAPI、OpenTelemetry、健康檢查）。MQTT 用戶端與 topic 保留在各自的 `Program.cs`。 |
 
 ```
 Sensor  --發佈-->  MQTT broker (localhost:1883)  --訂閱-->  CollectorCenter

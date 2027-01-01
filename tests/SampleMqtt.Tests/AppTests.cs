@@ -2,8 +2,11 @@ using System.Net;
 using System.Net.Http.Json;
 using System.Text;
 using System.Text.Json;
+using Microsoft.AspNetCore.Http;
 using Microsoft.Extensions.DependencyInjection;
+using Microsoft.Extensions.Options;
 using NSubstitute;
+using OpenTelemetry.Instrumentation.AspNetCore;
 using SampleMqtt.CollectorCenter.ReceivedHandles;
 using SampleMqtt.Sensor.Controllers;
 
@@ -75,6 +78,23 @@ public sealed class AppTests
 
         Assert.Equal(expected, sensorResponse.StatusCode);
         Assert.Equal(expected, collectorResponse.StatusCode);
+    }
+
+    [Theory]
+    [InlineData("/api/temperature", true)]
+    [InlineData("/live", false)]
+    [InlineData("/metrics", false)]
+    [InlineData("/app.js", false)]
+    [InlineData("/openapi/v1.json", false)]
+    [InlineData("/scalar/v1", false)]
+    public void Only_Business_Requests_Are_Traced(string path, bool expected)
+    {
+        using var factory = new IsolatedAppFactory<TemperatureController>();
+        var options = factory.Services.GetRequiredService<IOptionsMonitor<AspNetCoreTraceInstrumentationOptions>>().CurrentValue;
+        var context = new DefaultHttpContext();
+        context.Request.Path = path;
+
+        Assert.Equal(expected, options.Filter!(context));
     }
 
     [Fact]

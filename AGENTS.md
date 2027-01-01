@@ -22,6 +22,7 @@ The README explains what this sample demonstrates, how it is organised and how t
 - Projects:
   - `src/SampleMqtt.CollectorCenter/SampleMqtt.CollectorCenter.csproj` (web)
   - `src/SampleMqtt.Sensor/SampleMqtt.Sensor.csproj` (web)
+  - `src/SampleMqtt.ServiceDefaults/SampleMqtt.ServiceDefaults.csproj` (library, Web API setup shared by the apps)
   - `src/SampleMqtt/SampleMqtt.csproj` (library/app)
   - `tests/SampleMqtt.Tests/SampleMqtt.Tests.csproj` (tests)
 
@@ -41,5 +42,6 @@ CI runs on GitHub Actions: `.github/workflows/codecov.yml`, `.github/workflows/d
 
 - Follow the existing code style and `.editorconfig` (when present). Match the surrounding code before introducing new patterns.
 - Async methods end with `Async`; interfaces start with `I`; prefer constructor injection.
+- Put setup that is identical in both apps in `SampleMqtt.ServiceDefaults`; keep the MQTT client and its topics in the `Program.cs` of each app.
 - Values in `appsettings*.json` are local development samples. Never commit real secrets, tokens or connection strings.
 - Commit messages follow Conventional Commits (`feat:`, `fix:`, `refactor:`, `docs:`, `chore:`, `ci:`).

@@ -13,6 +13,7 @@ An **MQTT** publish/subscribe sample built on [MQTTnet](https://github.com/dotne
 | `SampleMqtt` | Library: `IMqttClient`, `AddEasyMqttClient(...)`, topic **enqueue filters** for publishing and topic **received filters/handlers** for subscribing, plus a tracing message handler. |
 | `SampleMqtt.Sensor` | Publisher Web API. `POST /api/Temperature` publishes to `home/temperature/data`; `POST /api/Humidity` publishes to `home/humidity/data`. |
 | `SampleMqtt.CollectorCenter` | Subscriber. `TemperatureReceivedHandle` and `HumidityReceivedHandle` process the received messages. |
+| `SampleMqtt.ServiceDefaults` | Library: the Web API plumbing that is the same in both apps (controllers, OpenAPI, OpenTelemetry, health checks). Each app keeps its MQTT client and topics in its own `Program.cs`. |
 
 ```
 Sensor  --publish-->  MQTT broker (localhost:1883)  --subscribe-->  CollectorCenter

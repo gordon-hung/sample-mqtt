@@ -11,6 +11,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleMqtt.CollectorCenter"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleMqtt.Sensor", "src\SampleMqtt.Sensor\SampleMqtt.Sensor.csproj", "{7151A739-C610-4FDC-9796-C5AA04257FC1}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleMqtt.ServiceDefaults", "src\SampleMqtt.ServiceDefaults\SampleMqtt.ServiceDefaults.csproj", "{6C1E0B52-3F0E-4B6B-9B0E-5A2D7C9E4F11}"
+EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SampleMqtt.Tests", "tests\SampleMqtt.Tests\SampleMqtt.Tests.csproj", "{5F7B5464-7295-4C0D-8A1D-F03E55650DB4}"
@@ -37,6 +39,10 @@ Global
 		{5F7B5464-7295-4C0D-8A1D-F03E55650DB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5F7B5464-7295-4C0D-8A1D-F03E55650DB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5F7B5464-7295-4C0D-8A1D-F03E55650DB4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6C1E0B52-3F0E-4B6B-9B0E-5A2D7C9E4F11}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C1E0B52-3F0E-4B6B-9B0E-5A2D7C9E4F11}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C1E0B52-3F0E-4B6B-9B0E-5A2D7C9E4F11}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C1E0B52-3F0E-4B6B-9B0E-5A2D7C9E4F11}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -46,6 +52,7 @@ Global
 		{F3EBF0E9-4951-4FF7-9C61-43FF6C5C2AF4} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{7151A739-C610-4FDC-9796-C5AA04257FC1} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{5F7B5464-7295-4C0D-8A1D-F03E55650DB4} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
+		{6C1E0B52-3F0E-4B6B-9B0E-5A2D7C9E4F11} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {D939A36A-4CBB-4A9D-A7A4-5F7C88500B4F}
