@@ -1,6 +1,6 @@
 # sample-mqtt
 
-[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-mqtt) [![codecov](https://codecov.io/github/gordon-hung/sample-mqtt/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-mqtt) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-mqtt&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-mqtt)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-mqtt) [![codecov](https://codecov.io/github/gordon-hung/sample-mqtt/graph/badge.svg)](https://codecov.io/github/gordon-hung/sample-mqtt) [![Quality gate status](https://sonarcloud.io/api/project_badges/measure?project=gordon-hung_sample-mqtt&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=gordon-hung_sample-mqtt) [![OSV-Scanner](https://github.com/gordon-hung/sample-mqtt/actions/workflows/osv-scanner.yml/badge.svg)](https://github.com/gordon-hung/sample-mqtt/actions/workflows/osv-scanner.yml)
 
 [English](README.md) | **繁體中文**
 
